@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log a Goblin Sighting</title>
+  <link rel="stylesheet" href="https://unpkg.com/snes.css@1.0.1/dist/snes.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="padding: 2rem; background-color: #e3e3e3;">
+
+  <div class="snes-container" style="max-width: 1000px; margin: auto;">
+    <h2 class="snes-label">Log a Goblin Sighting</h2>
+    <div class="snes-form-group">
+    <label for="goblin" class="snes-label">Choose your Goblin</label>
+    <div class="snes-input">
+    <select id="goblin" class="snes-select">
+      <option value="Pedantic Pirate">Pedantic Pirate</option>
+      <option value="Passive Aggressive Parrot">Passive Aggressive Parrot</option>
+      <option value="Demonic Dragon">Demonic Dragon</option>
+      <option value="Hard-hearted Hydra">Hard-hearted Hydra</option>
+      <option value="Exlusionary Elf">Exclusionary Elf</option>
+      <option value="Griping Gnome">Griping Gnome</option>
+    </select>
+</div>
+    </div>
+<br>
+  <label style="margin-bottom:20px;display:block;">Impact (0 = meh, 10 = catastrophic)</label>
+    <input type="range" id="impact" class="snes-range has-ocean-bg" min="0" max="10" value="5">
+<br>
+<label style="margin-bottom:20px;display:block;">Emotional impact (0 = meh, 10 = table flipping mode)</label>
+    <input type="range" id="feelings" class="snes-range has-aged-yellow-thumb has-ember-bg" min="0" max="10" value="5">
+<br>
+    <button id="submit" class="snes-button" style="margin-top: 1rem;">Submit Goblin Sighting</button>
+    <p id="confirm" class="snes-label" style="margin-top: 1rem;"></p>
+  </div>
+
+  <script src="logging.js"></script>
+</body>
+</html>
